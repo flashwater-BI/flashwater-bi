@@ -1,10 +1,10 @@
 {
   "meta": {
     "version": "v23",
-    "generated_at": "2026-12-04 17:49:16",
+    "generated_at": "2026-12-05 17:16:51",
     "data_range": {
       "from": "2026-04-17",
-      "to": "2026-12-03"
+      "to": "2026-12-04"
     },
     "current_month": "2026-12",
     "platforms": [
@@ -8225,8 +8225,8 @@
       "orders": 60,
       "net_orders": 59,
       "sales": 2186.9,
-      "refund": 285.84,
-      "net_sales": 1901.06,
+      "refund": 290.84,
+      "net_sales": 1896.06,
       "cost": 474.29
     },
     {
@@ -8291,8 +8291,8 @@
       "orders": 51,
       "net_orders": 49,
       "sales": 2049.9,
-      "refund": 256.0,
-      "net_sales": 1793.9,
+      "refund": 261.0,
+      "net_sales": 1788.9,
       "cost": 349.07
     },
     {
@@ -8357,8 +8357,8 @@
       "orders": 34,
       "net_orders": 32,
       "sales": 1507.0,
-      "refund": 162.0,
-      "net_sales": 1345.0,
+      "refund": 167.0,
+      "net_sales": 1340.0,
       "cost": 264.11
     },
     {
@@ -8390,8 +8390,8 @@
       "orders": 44,
       "net_orders": 41,
       "sales": 1892.9,
-      "refund": 426.88,
-      "net_sales": 1466.02,
+      "refund": 431.88,
+      "net_sales": 1461.02,
       "cost": 353.19
     },
     {
@@ -8423,8 +8423,8 @@
       "orders": 41,
       "net_orders": 41,
       "sales": 1768.9,
-      "refund": 82.37,
-      "net_sales": 1686.53,
+      "refund": 94.37,
+      "net_sales": 1674.53,
       "cost": 350.45
     },
     {
@@ -8522,8 +8522,8 @@
       "orders": 49,
       "net_orders": 46,
       "sales": 1974.9,
-      "refund": 171.05,
-      "net_sales": 1803.85,
+      "refund": 181.05,
+      "net_sales": 1793.85,
       "cost": 377.08
     },
     {
@@ -8555,8 +8555,8 @@
       "orders": 75,
       "net_orders": 73,
       "sales": 3390.9,
-      "refund": 241.0,
-      "net_sales": 3149.9,
+      "refund": 265.5,
+      "net_sales": 3125.4,
       "cost": 566.66
     },
     {
@@ -8586,11 +8586,11 @@
       "platform": "抖店",
       "is_bd": false,
       "orders": 42,
-      "net_orders": 40,
+      "net_orders": 39,
       "sales": 1746.8,
-      "refund": 33.0,
-      "net_sales": 1713.8,
-      "cost": 304.29
+      "refund": 127.0,
+      "net_sales": 1619.8,
+      "cost": 296.71
     },
     {
       "date": "2026-12-03",
@@ -8602,6 +8602,39 @@
       "refund": 0.0,
       "net_sales": 633.05,
       "cost": 211.23
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "天猫",
+      "is_bd": false,
+      "orders": 24,
+      "net_orders": 18,
+      "sales": 1035.43,
+      "refund": 233.32,
+      "net_sales": 802.11,
+      "cost": 151.14
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "抖店",
+      "is_bd": false,
+      "orders": 39,
+      "net_orders": 23,
+      "sales": 818.8,
+      "refund": 0.0,
+      "net_sales": 818.8,
+      "cost": 171.69
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "拼多多",
+      "is_bd": false,
+      "orders": 46,
+      "net_orders": 46,
+      "sales": 1017.07,
+      "refund": 0.0,
+      "net_sales": 1017.07,
+      "cost": 306.63
     }
   ],
   "shipping_daily": [
@@ -16631,8 +16664,8 @@
       "orders": 49,
       "net_orders": 49,
       "sales": 1764.0,
-      "refund": 35.0,
-      "net_sales": 1729.0,
+      "refund": 40.0,
+      "net_sales": 1724.0,
       "cost": 396.17
     },
     {
@@ -16730,8 +16763,8 @@
       "orders": 39,
       "net_orders": 38,
       "sales": 1416.0,
-      "refund": 112.9,
-      "net_sales": 1303.1,
+      "refund": 117.9,
+      "net_sales": 1298.1,
       "cost": 257.54
     },
     {
@@ -16796,8 +16829,8 @@
       "orders": 36,
       "net_orders": 34,
       "sales": 1519.0,
-      "refund": 168.98,
-      "net_sales": 1350.02,
+      "refund": 178.98,
+      "net_sales": 1340.02,
       "cost": 281.12
     },
     {
@@ -16829,8 +16862,8 @@
       "orders": 39,
       "net_orders": 37,
       "sales": 1810.9,
-      "refund": 151.89,
-      "net_sales": 1659.01,
+      "refund": 158.89,
+      "net_sales": 1652.01,
       "cost": 336.74
     },
     {
@@ -16862,8 +16895,8 @@
       "orders": 43,
       "net_orders": 42,
       "sales": 1797.7,
-      "refund": 85.0,
-      "net_sales": 1712.7,
+      "refund": 90.0,
+      "net_sales": 1707.7,
       "cost": 358.98
     },
     {
@@ -16928,8 +16961,8 @@
       "orders": 42,
       "net_orders": 42,
       "sales": 1898.0,
-      "refund": 40.8,
-      "net_sales": 1857.2,
+      "refund": 50.8,
+      "net_sales": 1847.2,
       "cost": 363.11
     },
     {
@@ -16961,8 +16994,8 @@
       "orders": 69,
       "net_orders": 65,
       "sales": 2801.9,
-      "refund": 105.0,
-      "net_sales": 2696.9,
+      "refund": 129.5,
+      "net_sales": 2672.4,
       "cost": 506.3
     },
     {
@@ -16994,8 +17027,8 @@
       "orders": 45,
       "net_orders": 44,
       "sales": 1913.9,
-      "refund": 33.0,
-      "net_sales": 1880.9,
+      "refund": 94.0,
+      "net_sales": 1819.9,
       "cost": 316.98
     },
     {
@@ -17013,23 +17046,56 @@
       "date": "2026-12-04",
       "platform": "天猫",
       "is_bd": false,
-      "orders": 5,
-      "net_orders": 5,
-      "sales": 175.14,
+      "orders": 14,
+      "net_orders": 14,
+      "sales": 635.14,
       "refund": 0.0,
-      "net_sales": 175.14,
-      "cost": 37.9
+      "net_sales": 635.14,
+      "cost": 119.27
     },
     {
       "date": "2026-12-04",
       "platform": "抖店",
       "is_bd": false,
-      "orders": 19,
-      "net_orders": 18,
-      "sales": 718.8,
+      "orders": 44,
+      "net_orders": 26,
+      "sales": 1092.8,
+      "refund": 33.0,
+      "net_sales": 1059.8,
+      "cost": 195.8
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "拼多多",
+      "is_bd": false,
+      "orders": 46,
+      "net_orders": 46,
+      "sales": 1017.07,
       "refund": 0.0,
-      "net_sales": 718.8,
-      "cost": 128.31
+      "net_sales": 1017.07,
+      "cost": 306.63
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "天猫",
+      "is_bd": false,
+      "orders": 9,
+      "net_orders": 9,
+      "sales": 342.11,
+      "refund": 0.0,
+      "net_sales": 342.11,
+      "cost": 69.77
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "抖店",
+      "is_bd": false,
+      "orders": 14,
+      "net_orders": 14,
+      "sales": 444.8,
+      "refund": 0.0,
+      "net_sales": 444.8,
+      "cost": 96.62
     }
   ],
   "refund_daily": [
@@ -23342,27 +23408,27 @@
       "date": "2026-12-04",
       "platform": "天猫",
       "is_bd": false,
-      "orders": 2,
-      "net_orders": 2,
-      "sales": 93.38,
-      "refund": 93.38,
-      "net_sales": 93.38,
+      "orders": 8,
+      "net_orders": 8,
+      "sales": 326.7,
+      "refund": 326.7,
+      "net_sales": 326.7,
       "cost": 0,
-      "original_orders": 2,
-      "original_sales": 93.38
+      "original_orders": 8,
+      "original_sales": 326.7
     },
     {
       "date": "2026-12-04",
       "platform": "抖店",
       "is_bd": false,
-      "orders": 3,
-      "net_orders": 3,
-      "sales": 89.0,
-      "refund": 89.0,
-      "net_sales": 89.0,
+      "orders": 20,
+      "net_orders": 20,
+      "sales": 249.5,
+      "refund": 249.5,
+      "net_sales": 249.5,
       "cost": 0,
-      "original_orders": 3,
-      "original_sales": 110.0
+      "original_orders": 20,
+      "original_sales": 905.0
     }
   ],
   "product_sales_daily": [
@@ -37645,28 +37711,84 @@
       "qty": 26,
       "sales": 0.0,
       "orders": 26
+    },
+    {
+      "date": "2026-12-04",
+      "item_name": "FW清舒护龈漱口水248ml",
+      "sku_code": "1001",
+      "qty": 58,
+      "sales": 1688.39,
+      "orders": 57
+    },
+    {
+      "date": "2026-12-04",
+      "item_name": "FW清舒护龈漱口水500ml",
+      "sku_code": "1002",
+      "qty": 27,
+      "sales": 658.02,
+      "orders": 25
+    },
+    {
+      "date": "2026-12-04",
+      "item_name": "FW清润护齿漱口水248ml",
+      "sku_code": "1005",
+      "qty": 8,
+      "sales": 279.14,
+      "orders": 8
+    },
+    {
+      "date": "2026-12-04",
+      "item_name": "FW轻柔舒护漱口水500ml*新",
+      "sku_code": "6f00037",
+      "qty": 17,
+      "sales": 227.0,
+      "orders": 17
+    },
+    {
+      "date": "2026-12-04",
+      "item_name": "FW清润护齿体验包30ml",
+      "sku_code": "1006",
+      "qty": 91,
+      "sales": 37.8,
+      "orders": 91
+    },
+    {
+      "date": "2026-12-04",
+      "item_name": "FW单页卡",
+      "sku_code": "6f00036",
+      "qty": 39,
+      "sales": 0.0,
+      "orders": 39
+    },
+    {
+      "date": "2026-12-04",
+      "item_name": "FW3折页粉卡",
+      "sku_code": "6f00029",
+      "qty": 46,
+      "sales": 0.0,
+      "orders": 46
     }
   ],
   "platform_summary": {
     "天猫": {
-      "sales": 723596.11,
-      "orders": 16239,
-      "refund": 192554.12,
-      "net": 531041.99,
-      "cost": 143858.02,
+      "sales": 724631.54,
+      "orders": 16263,
+      "refund": 192787.44,
+      "net": 531844.1,
+      "cost": 144048.98,
       "bd_count": 233,
       "first_date": "2026-04-17",
-      "last_date": "2026-12-03"
+      "last_date": "2026-12-04"
     },
     "抖店": {
-      "sales": 999548.47,
-      "orders": 25569,
-      "refund": 194868.53,
-      "net": 804679.94,
-      "cost": 215833.1,
+      "sales": 1000367.27,
+      "orders": 25608,
+      "refund": 195029.03,
+      "net": 805338.24,
+      "cost": 216100.69,
       "bd_count": 71,
       "first_date": "2026-04-17",
-      "last_date": "2026-12-03"
+      "last_date": "2026-12-04"
     },
     "小红书": {
       "sales": 16475.5,
@@ -37679,22 +37801,22 @@
       "last_date": "2026-10-12"
     },
     "拼多多": {
-      "sales": 98234.51,
-      "orders": 3289,
+      "sales": 99251.58,
+      "orders": 3335,
       "refund": 0.0,
-      "net": 98234.51,
-      "cost": 27102.08,
+      "net": 99251.58,
+      "cost": 27408.71,
       "bd_count": 0,
       "first_date": "2026-08-04",
-      "last_date": "2026-12-03"
+      "last_date": "2026-12-04"
     }
   },
   "total_summary": {
-    "sales": 1837854.59,
-    "orders": 45471,
-    "refund": 389193.32,
-    "net": 1448661.27,
-    "cost": 389184.85
+    "sales": 1840725.89,
+    "orders": 45580,
+    "refund": 389587.14,
+    "net": 1451138.75,
+    "cost": 389950.03
   },
   "dim_products": [
     {
@@ -38020,11 +38142,11 @@
       "goods_code": "1005",
       "spec_name": "",
       "warehouse_code": "001",
-      "quantity": 956.0,
+      "quantity": 950.0,
       "lock_size": 1.0,
       "underway": 0.0,
       "defect_num": 0.0,
-      "cost_total": 4540.9242,
+      "cost_total": 4512.4248,
       "unit_cost": 4.75
     },
     {
@@ -38080,11 +38202,11 @@
       "goods_code": "1002",
       "spec_name": "FW清舒护龈漱口水500ml",
       "warehouse_code": "001",
-      "quantity": 1598.0,
-      "lock_size": 10.0,
+      "quantity": 1575.0,
+      "lock_size": 3.0,
       "underway": 1.0,
       "defect_num": 0.0,
-      "cost_total": 10945.2916,
+      "cost_total": 10787.7558,
       "unit_cost": 6.85
     },
     {
@@ -38164,11 +38286,11 @@
       "goods_code": "1006",
       "spec_name": "",
       "warehouse_code": "001",
-      "quantity": 5588.0,
-      "lock_size": 7.0,
+      "quantity": 5507.0,
+      "lock_size": 12.0,
       "underway": 1.0,
       "defect_num": 0.0,
-      "cost_total": 15813.8003,
+      "cost_total": 15584.5705,
       "unit_cost": 2.83
     },
     {
@@ -38232,15 +38354,27 @@
       "unit_cost": 0.0
     },
     {
+      "sku_code": "1001",
+      "goods_code": "1001",
+      "spec_name": "",
+      "warehouse_code": "003",
+      "quantity": 0.0,
+      "lock_size": 0.0,
+      "underway": 1.0,
+      "defect_num": 0.0,
+      "cost_total": 0.0,
+      "unit_cost": 0.0
+    },
+    {
       "sku_code": "6f00029",
       "goods_code": "6f00029",
       "spec_name": "",
       "warehouse_code": "001",
-      "quantity": 2607.0,
+      "quantity": 2587.0,
       "lock_size": 4.0,
       "underway": 0.0,
       "defect_num": 0.0,
-      "cost_total": 521.4,
+      "cost_total": 517.4,
       "unit_cost": 0.2
     },
     {
@@ -38272,11 +38406,11 @@
       "goods_code": "1001",
       "spec_name": "",
       "warehouse_code": "001",
-      "quantity": 4439.0,
-      "lock_size": 5.0,
+      "quantity": 4378.0,
+      "lock_size": 9.0,
       "underway": 0.0,
       "defect_num": 0.0,
-      "cost_total": 21085.1501,
+      "cost_total": 20795.4001,
       "unit_cost": 4.75
     }
   ],
@@ -38284,22 +38418,22 @@
     "carriers": [
       {
         "name": "申通",
-        "orders": 30876,
+        "orders": 30914,
         "shops": 4
       },
       {
         "name": "中通",
-        "orders": 7098,
+        "orders": 7117,
         "shops": 4
       },
       {
         "name": "STO",
-        "orders": 2629,
+        "orders": 2653,
         "shops": 1
       },
       {
         "name": "ZTO",
-        "orders": 660,
+        "orders": 682,
         "shops": 1
       },
       {
@@ -38316,58 +38450,58 @@
     "provinces": [
       {
         "province": "广东省",
-        "orders": 5420,
-        "sales": 212196.05
+        "orders": 5439,
+        "sales": 212595.14
       },
       {
         "province": "浙江省",
-        "orders": 3369,
-        "sales": 132014.71
+        "orders": 3374,
+        "sales": 132068.81
       },
       {
         "province": "江苏省",
-        "orders": 2987,
-        "sales": 115653.95
+        "orders": 2993,
+        "sales": 115799.39
       },
       {
         "province": "山东省",
-        "orders": 2190,
-        "sales": 79975.67
+        "orders": 2197,
+        "sales": 80108.15
       },
       {
         "province": "河南省",
-        "orders": 1906,
-        "sales": 67184.95
+        "orders": 1910,
+        "sales": 67237.39
       },
       {
         "province": "四川省",
-        "orders": 1881,
-        "sales": 74791.03
+        "orders": 1885,
+        "sales": 74914.44
       },
       {
         "province": "湖南省",
-        "orders": 1707,
-        "sales": 64920.42
+        "orders": 1714,
+        "sales": 65289.07
       },
       {
         "province": "福建省",
-        "orders": 1705,
-        "sales": 68021.7
+        "orders": 1711,
+        "sales": 68115.45
       },
       {
         "province": "湖北省",
-        "orders": 1626,
-        "sales": 61047.6
+        "orders": 1634,
+        "sales": 61269.04
       },
       {
         "province": "安徽省",
-        "orders": 1452,
-        "sales": 54798.71
+        "orders": 1459,
+        "sales": 55023.29
       },
       {
         "province": "河北省",
-        "orders": 1413,
-        "sales": 51222.31
+        "orders": 1416,
+        "sales": 51323.69
       },
       {
         "province": "上海",
@@ -38376,38 +38510,38 @@
       },
       {
         "province": "江西省",
-        "orders": 1236,
-        "sales": 46170.78
+        "orders": 1240,
+        "sales": 46285.02
       },
       {
         "province": "北京",
-        "orders": 1168,
-        "sales": 49320.51
+        "orders": 1172,
+        "sales": 49424.19
       },
       {
         "province": "陕西省",
-        "orders": 1103,
-        "sales": 38584.84
+        "orders": 1105,
+        "sales": 38638.11
       },
       {
         "province": "广西壮族自治区",
-        "orders": 981,
-        "sales": 36955.6
+        "orders": 988,
+        "sales": 37140.72
       },
       {
         "province": "重庆",
-        "orders": 887,
-        "sales": 34025.57
+        "orders": 889,
+        "sales": 34076.84
       },
       {
         "province": "辽宁省",
-        "orders": 886,
-        "sales": 32914.69
+        "orders": 887,
+        "sales": 32947.69
       },
       {
         "province": "山西省",
-        "orders": 656,
-        "sales": 24637.03
+        "orders": 657,
+        "sales": 24687.03
       },
       {
         "province": "贵州省",
@@ -39348,7 +39482,12 @@
       },
       {
         "date": "2026-12-04",
-        "orders": 24,
+        "orders": 104,
+        "carriers": 4
+      },
+      {
+        "date": "2026-12-05",
+        "orders": 23,
         "carriers": 2
       }
     ],
@@ -42521,12 +42660,32 @@
       {
         "date": "2026-12-04",
         "name": "申通",
-        "orders": 18
+        "orders": 37
+      },
+      {
+        "date": "2026-12-04",
+        "name": "STO",
+        "orders": 24
+      },
+      {
+        "date": "2026-12-04",
+        "name": "ZTO",
+        "orders": 22
       },
       {
         "date": "2026-12-04",
         "name": "中通",
-        "orders": 6
+        "orders": 21
+      },
+      {
+        "date": "2026-12-05",
+        "name": "申通",
+        "orders": 19
+      },
+      {
+        "date": "2026-12-05",
+        "name": "中通",
+        "orders": 4
       }
     ],
     "daily_province": [
@@ -72203,80 +72362,218 @@
       {
         "date": "2026-12-04",
         "province": "广东省",
-        "orders": 4,
-        "sales": 123.18
-      },
-      {
-        "date": "2026-12-04",
-        "province": "陕西省",
-        "orders": 2,
-        "sales": 78.0
+        "orders": 20,
+        "sales": 416.89
       },
       {
         "date": "2026-12-04",
         "province": "湖南省",
-        "orders": 2,
-        "sales": 72.0
+        "orders": 8,
+        "sales": 407.65
       },
       {
         "date": "2026-12-04",
         "province": "湖北省",
-        "orders": 2,
-        "sales": 33.0
+        "orders": 7,
+        "sales": 160.06
       },
       {
         "date": "2026-12-04",
         "province": "浙江省",
-        "orders": 2,
-        "sales": 117.0
-      },
-      {
-        "date": "2026-12-04",
-        "province": "河南省",
-        "orders": 2,
-        "sales": 55.38
-      },
-      {
-        "date": "2026-12-04",
-        "province": "江西省",
-        "orders": 2,
-        "sales": 66.0
-      },
-      {
-        "date": "2026-12-04",
-        "province": "江苏省",
-        "orders": 2,
-        "sales": 72.0
-      },
-      {
-        "date": "2026-12-04",
-        "province": "安徽省",
-        "orders": 2,
-        "sales": 101.0
-      },
-      {
-        "date": "2026-12-04",
-        "province": "黑龙江省",
-        "orders": 1,
-        "sales": 37.38
-      },
-      {
-        "date": "2026-12-04",
-        "province": "重庆",
-        "orders": 1,
-        "sales": 62.0
+        "orders": 7,
+        "sales": 171.1
       },
       {
         "date": "2026-12-04",
         "province": "福建省",
+        "orders": 6,
+        "sales": 69.24
+      },
+      {
+        "date": "2026-12-04",
+        "province": "河南省",
+        "orders": 6,
+        "sales": 107.82
+      },
+      {
+        "date": "2026-12-04",
+        "province": "江苏省",
+        "orders": 6,
+        "sales": 172.54
+      },
+      {
+        "date": "2026-12-04",
+        "province": "广西壮族自治区",
+        "orders": 6,
+        "sales": 177.02
+      },
+      {
+        "date": "2026-12-04",
+        "province": "山东省",
+        "orders": 6,
+        "sales": 93.48
+      },
+      {
+        "date": "2026-12-04",
+        "province": "安徽省",
+        "orders": 6,
+        "sales": 179.22
+      },
+      {
+        "date": "2026-12-04",
+        "province": "江西省",
+        "orders": 5,
+        "sales": 147.24
+      },
+      {
+        "date": "2026-12-04",
+        "province": "陕西省",
+        "orders": 4,
+        "sales": 131.27
+      },
+      {
+        "date": "2026-12-04",
+        "province": "重庆",
+        "orders": 3,
+        "sales": 113.27
+      },
+      {
+        "date": "2026-12-04",
+        "province": "四川省",
+        "orders": 3,
+        "sales": 90.41
+      },
+      {
+        "date": "2026-12-04",
+        "province": "北京",
+        "orders": 3,
+        "sales": 70.68
+      },
+      {
+        "date": "2026-12-04",
+        "province": "黑龙江省",
+        "orders": 2,
+        "sales": 74.76
+      },
+      {
+        "date": "2026-12-04",
+        "province": "河北省",
+        "orders": 2,
+        "sales": 68.0
+      },
+      {
+        "date": "2026-12-04",
+        "province": "辽宁省",
         "orders": 1,
         "sales": 33.0
+      },
+      {
+        "date": "2026-12-04",
+        "province": "新疆维吾尔自治区",
+        "orders": 1,
+        "sales": 0
       },
       {
         "date": "2026-12-04",
         "province": "山西省",
         "orders": 1,
         "sales": 44.0
+      },
+      {
+        "date": "2026-12-04",
+        "province": "天津",
+        "orders": 1,
+        "sales": 17.36
+      },
+      {
+        "date": "2026-12-05",
+        "province": "湖北省",
+        "orders": 3,
+        "sales": 94.38
+      },
+      {
+        "date": "2026-12-05",
+        "province": "广东省",
+        "orders": 3,
+        "sales": 105.38
+      },
+      {
+        "date": "2026-12-05",
+        "province": "安徽省",
+        "orders": 3,
+        "sales": 146.36
+      },
+      {
+        "date": "2026-12-05",
+        "province": "江苏省",
+        "orders": 2,
+        "sales": 44.9
+      },
+      {
+        "date": "2026-12-05",
+        "province": "吉林省",
+        "orders": 2,
+        "sales": 42.9
+      },
+      {
+        "date": "2026-12-05",
+        "province": "黑龙江省",
+        "orders": 1,
+        "sales": 33.0
+      },
+      {
+        "date": "2026-12-05",
+        "province": "福建省",
+        "orders": 1,
+        "sales": 57.51
+      },
+      {
+        "date": "2026-12-05",
+        "province": "湖南省",
+        "orders": 1,
+        "sales": 33.0
+      },
+      {
+        "date": "2026-12-05",
+        "province": "河北省",
+        "orders": 1,
+        "sales": 33.38
+      },
+      {
+        "date": "2026-12-05",
+        "province": "江西省",
+        "orders": 1,
+        "sales": 33.0
+      },
+      {
+        "date": "2026-12-05",
+        "province": "广西壮族自治区",
+        "orders": 1,
+        "sales": 8.1
+      },
+      {
+        "date": "2026-12-05",
+        "province": "山西省",
+        "orders": 1,
+        "sales": 50.0
+      },
+      {
+        "date": "2026-12-05",
+        "province": "山东省",
+        "orders": 1,
+        "sales": 39.0
+      },
+      {
+        "date": "2026-12-05",
+        "province": "四川省",
+        "orders": 1,
+        "sales": 33.0
+      },
+      {
+        "date": "2026-12-05",
+        "province": "北京",
+        "orders": 1,
+        "sales": 33.0
       }
     ]
   },
@@ -72287,74 +72584,74 @@
       "prev_label": "2026-11",
       "payment": {
         "current": {
-          "orders": 277,
-          "sales": 11281.69,
-          "refund": 906.32,
-          "net_sales": 10375.37,
-          "net_orders": 259,
-          "cost": 2120.83,
-          "margin": 0.812,
-          "asp": 40.73,
-          "refund_rate": 0.0803
+          "orders": 386,
+          "sales": 14152.99,
+          "refund": 1268.14,
+          "net_sales": 12884.85,
+          "net_orders": 345,
+          "cost": 2742.71,
+          "margin": 0.8062,
+          "asp": 36.67,
+          "refund_rate": 0.0896
         },
         "previous": {
           "orders": 3163,
           "sales": 127082.26,
-          "refund": 21704.25,
-          "net_sales": 105378.01,
+          "refund": 21736.25,
+          "net_sales": 105346.01,
           "net_orders": 2807,
           "cost": 23153.96,
           "margin": 0.8178,
           "asp": 40.18,
-          "refund_rate": 0.1708
+          "refund_rate": 0.171
         }
       },
       "net_sales": {
         "current": {
-          "orders": 259,
-          "sales": 10375.37,
-          "refund": 245.05,
-          "net_sales": 10375.37,
-          "net_orders": 259,
-          "cost": 2120.83,
-          "margin": 0.7956,
-          "asp": 40.06,
-          "refund_rate": 0.0236
+          "orders": 345,
+          "sales": 12884.85,
+          "refund": 340.55,
+          "net_sales": 12884.85,
+          "net_orders": 345,
+          "cost": 2742.71,
+          "margin": 0.7871,
+          "asp": 37.35,
+          "refund_rate": 0.0264
         },
         "previous": {
           "orders": 2807,
-          "sales": 105495.41,
-          "refund": 7251.86,
-          "net_sales": 105495.41,
+          "sales": 105463.41,
+          "refund": 7283.86,
+          "net_sales": 105463.41,
           "net_orders": 2807,
           "cost": 23153.96,
           "margin": 0.7805,
-          "asp": 37.58,
-          "refund_rate": 0.0687
+          "asp": 37.57,
+          "refund_rate": 0.0691
         }
       },
       "shipping": {
         "current": {
-          "orders": 288,
-          "sales": 11778.29,
-          "refund": 178.8,
-          "net_sales": 11599.49,
-          "net_orders": 282,
-          "cost": 2322.75,
-          "margin": 0.8028,
-          "asp": 40.9,
-          "refund_rate": 0.0152
+          "orders": 391,
+          "sales": 14416.27,
+          "refund": 307.3,
+          "net_sales": 14108.97,
+          "net_orders": 368,
+          "cost": 2944.63,
+          "margin": 0.7957,
+          "asp": 36.87,
+          "refund_rate": 0.0213
         },
         "previous": {
           "orders": 2788,
           "sales": 110143.87,
-          "refund": 6576.8,
-          "net_sales": 103567.07,
+          "refund": 6608.8,
+          "net_sales": 103535.07,
           "net_orders": 2704,
           "cost": 22070.2,
           "margin": 0.7996,
           "asp": 39.51,
-          "refund_rate": 0.0597
+          "refund_rate": 0.06
         }
       }
     },
@@ -72364,151 +72661,151 @@
       "prev_label": "11/23-11/30",
       "payment": {
         "current": {
-          "orders": 351,
-          "sales": 14924.05,
-          "refund": 1316.37,
-          "net_sales": 13607.68,
-          "net_orders": 329,
-          "cost": 2761.41,
-          "margin": 0.815,
-          "asp": 42.52,
-          "refund_rate": 0.0882
+          "orders": 460,
+          "sales": 17795.35,
+          "refund": 1678.19,
+          "net_sales": 16117.16,
+          "net_orders": 415,
+          "cost": 3383.29,
+          "margin": 0.8099,
+          "asp": 38.69,
+          "refund_rate": 0.0943
         },
         "previous": {
           "orders": 569,
           "sales": 22652.16,
-          "refund": 3305.3,
-          "net_sales": 19346.86,
+          "refund": 3332.3,
+          "net_sales": 19319.86,
           "net_orders": 510,
           "cost": 4051.23,
           "margin": 0.8212,
           "asp": 39.81,
-          "refund_rate": 0.1459
+          "refund_rate": 0.1471
         }
       },
       "net_sales": {
         "current": {
-          "orders": 329,
-          "sales": 13607.68,
-          "refund": 317.05,
-          "net_sales": 13607.68,
-          "net_orders": 329,
-          "cost": 2761.41,
-          "margin": 0.7971,
-          "asp": 41.36,
-          "refund_rate": 0.0233
+          "orders": 415,
+          "sales": 16117.16,
+          "refund": 412.55,
+          "net_sales": 16117.16,
+          "net_orders": 415,
+          "cost": 3383.29,
+          "margin": 0.7901,
+          "asp": 38.84,
+          "refund_rate": 0.0256
         },
         "previous": {
           "orders": 510,
-          "sales": 19346.86,
-          "refund": 809.72,
-          "net_sales": 19346.86,
+          "sales": 19319.86,
+          "refund": 836.72,
+          "net_sales": 19319.86,
           "net_orders": 510,
           "cost": 4051.23,
-          "margin": 0.7906,
-          "asp": 37.94,
-          "refund_rate": 0.0419
+          "margin": 0.7903,
+          "asp": 37.88,
+          "refund_rate": 0.0433
         }
       },
       "shipping": {
         "current": {
-          "orders": 364,
-          "sales": 15176.4,
-          "refund": 250.8,
-          "net_sales": 14925.6,
-          "net_orders": 358,
-          "cost": 2983.24,
-          "margin": 0.8034,
-          "asp": 41.69,
-          "refund_rate": 0.0165
+          "orders": 467,
+          "sales": 17814.38,
+          "refund": 379.3,
+          "net_sales": 17435.08,
+          "net_orders": 444,
+          "cost": 3605.12,
+          "margin": 0.7976,
+          "asp": 38.15,
+          "refund_rate": 0.0213
         },
         "previous": {
           "orders": 505,
           "sales": 19605.52,
-          "refund": 1083.72,
-          "net_sales": 18521.8,
+          "refund": 1110.72,
+          "net_sales": 18494.8,
           "net_orders": 487,
           "cost": 3840.76,
           "margin": 0.8041,
           "asp": 38.82,
-          "refund_rate": 0.0553
+          "refund_rate": 0.0567
         }
       }
     },
     "dod": {
       "period": "日环比",
-      "current_label": "2026-12-03",
-      "prev_label": "2026-12-02",
+      "current_label": "2026-12-04",
+      "prev_label": "2026-12-03",
       "payment": {
         "current": {
-          "orders": 78,
-          "sales": 2803.99,
-          "refund": 33.0,
-          "net_sales": 2770.99,
-          "net_orders": 76,
-          "cost": 600.27,
-          "margin": 0.7859,
-          "asp": 35.95,
-          "refund_rate": 0.0118
+          "orders": 109,
+          "sales": 2871.3,
+          "refund": 233.32,
+          "net_sales": 2637.98,
+          "net_orders": 87,
+          "cost": 629.46,
+          "margin": 0.7808,
+          "asp": 26.34,
+          "refund_rate": 0.0813
         },
         "previous": {
-          "orders": 118,
-          "sales": 5151.39,
-          "refund": 495.49,
-          "net_sales": 4655.9,
-          "net_orders": 109,
-          "cost": 904.99,
-          "margin": 0.8243,
-          "asp": 43.66,
-          "refund_rate": 0.0962
+          "orders": 78,
+          "sales": 2803.99,
+          "refund": 127.0,
+          "net_sales": 2676.99,
+          "net_orders": 75,
+          "cost": 592.69,
+          "margin": 0.7886,
+          "asp": 35.95,
+          "refund_rate": 0.0453
         }
       },
       "net_sales": {
         "current": {
-          "orders": 76,
-          "sales": 2770.99,
+          "orders": 87,
+          "sales": 2637.98,
           "refund": 0,
-          "net_sales": 2770.99,
-          "net_orders": 76,
-          "cost": 600.27,
-          "margin": 0.7834,
-          "asp": 36.46,
+          "net_sales": 2637.98,
+          "net_orders": 87,
+          "cost": 629.46,
+          "margin": 0.7614,
+          "asp": 30.32,
           "refund_rate": 0.0
         },
         "previous": {
-          "orders": 109,
-          "sales": 4655.9,
-          "refund": 169.0,
-          "net_sales": 4655.9,
-          "net_orders": 109,
-          "cost": 904.99,
-          "margin": 0.8056,
-          "asp": 42.71,
-          "refund_rate": 0.0363
+          "orders": 75,
+          "sales": 2676.99,
+          "refund": 61.0,
+          "net_sales": 2676.99,
+          "net_orders": 75,
+          "cost": 592.69,
+          "margin": 0.7786,
+          "asp": 35.69,
+          "refund_rate": 0.0228
         }
       },
       "shipping": {
         "current": {
+          "orders": 104,
+          "sales": 2745.01,
+          "refund": 33.0,
+          "net_sales": 2712.01,
+          "net_orders": 86,
+          "cost": 621.7,
+          "margin": 0.7735,
+          "asp": 26.39,
+          "refund_rate": 0.012
+        },
+        "previous": {
           "orders": 85,
           "sales": 3196.0,
-          "refund": 33.0,
-          "net_sales": 3163.0,
+          "refund": 94.0,
+          "net_sales": 3102.0,
           "net_orders": 84,
           "cost": 654.33,
           "margin": 0.7953,
           "asp": 37.6,
-          "refund_rate": 0.0103
-        },
-        "previous": {
-          "orders": 102,
-          "sales": 4178.17,
-          "refund": 105.0,
-          "net_sales": 4073.17,
-          "net_orders": 98,
-          "cost": 819.79,
-          "margin": 0.8038,
-          "asp": 40.96,
-          "refund_rate": 0.0251
+          "refund_rate": 0.0294
         }
       }
     }
