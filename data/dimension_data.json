@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20 12:20:04",
+  "generated_at": "2026-12-21 19:12:23",
   "products": [
     {
       "sku_code": "1002",
@@ -324,11 +324,11 @@
       "goods_code": "1005",
       "spec_name": "",
       "warehouse_code": "001",
-      "quantity": 836.0,
+      "quantity": 834.0,
       "lock_size": 1.0,
       "underway": 0.0,
       "defect_num": 0.0,
-      "cost_total": 3970.9353,
+      "cost_total": 3961.4355,
       "unit_cost": 4.75
     },
     {
@@ -361,7 +361,7 @@
       "spec_name": "",
       "warehouse_code": "001",
       "quantity": 88.0,
-      "lock_size": 0.0,
+      "lock_size": 5.0,
       "underway": 0.0,
       "defect_num": 0.0,
       "cost_total": 333.3,
@@ -396,11 +396,11 @@
       "goods_code": "1002",
       "spec_name": "FW清舒护龈漱口水500ml",
       "warehouse_code": "001",
-      "quantity": 978.0,
-      "lock_size": 3.0,
+      "quantity": 946.0,
+      "lock_size": 2.0,
       "underway": 1.0,
       "defect_num": 0.0,
-      "cost_total": 6698.6724,
+      "cost_total": 6479.4923,
       "unit_cost": 6.85
     },
     {
@@ -480,11 +480,11 @@
       "goods_code": "1006",
       "spec_name": "",
       "warehouse_code": "001",
-      "quantity": 3779.0,
-      "lock_size": 14.0,
+      "quantity": 3681.0,
+      "lock_size": 7.0,
       "underway": 1.0,
       "defect_num": 0.0,
-      "cost_total": 10694.381,
+      "cost_total": 10417.0459,
       "unit_cost": 2.83
     },
     {
@@ -505,7 +505,7 @@
       "spec_name": "",
       "warehouse_code": "001",
       "quantity": 9705.0,
-      "lock_size": 0.0,
+      "lock_size": 6.0,
       "underway": 0.0,
       "defect_num": 0.0,
       "cost_total": 0.0,
@@ -564,11 +564,11 @@
       "goods_code": "6f00029",
       "spec_name": "",
       "warehouse_code": "001",
-      "quantity": 2404.0,
+      "quantity": 2391.0,
       "lock_size": 2.0,
       "underway": 0.0,
       "defect_num": 0.0,
-      "cost_total": 480.8,
+      "cost_total": 478.2,
       "unit_cost": 0.2
     },
     {
@@ -600,11 +600,11 @@
       "goods_code": "1001",
       "spec_name": "",
       "warehouse_code": "001",
-      "quantity": 3335.0,
-      "lock_size": 12.0,
+      "quantity": 3261.0,
+      "lock_size": 7.0,
       "underway": 0.0,
       "defect_num": 0.0,
-      "cost_total": 15841.1603,
+      "cost_total": 15489.6608,
       "unit_cost": 4.75
     }
   ],
@@ -612,22 +612,22 @@
     "carriers": [
       {
         "name": "申通",
-        "orders": 31655,
+        "orders": 31701,
         "shops": 5
       },
       {
         "name": "中通",
-        "orders": 7470,
+        "orders": 7490,
         "shops": 4
       },
       {
         "name": "STO",
-        "orders": 2841,
+        "orders": 2842,
         "shops": 1
       },
       {
         "name": "ZTO",
-        "orders": 701,
+        "orders": 702,
         "shops": 1
       },
       {
@@ -644,88 +644,88 @@
     "provinces": [
       {
         "province": "广东省",
-        "orders": 5629,
-        "sales": 218894.31
+        "orders": 5636,
+        "sales": 219356.31
       },
       {
         "province": "浙江省",
-        "orders": 3473,
-        "sales": 135444.07
+        "orders": 3480,
+        "sales": 135702.07
       },
       {
         "province": "江苏省",
-        "orders": 3083,
-        "sales": 119524.0
+        "orders": 3088,
+        "sales": 119739.51
       },
       {
         "province": "山东省",
-        "orders": 2283,
-        "sales": 81749.21
+        "orders": 2285,
+        "sales": 81804.21
       },
       {
         "province": "河南省",
-        "orders": 1963,
-        "sales": 68171.53
+        "orders": 1968,
+        "sales": 68325.91
       },
       {
         "province": "四川省",
-        "orders": 1952,
-        "sales": 77341.1
+        "orders": 1954,
+        "sales": 77403.1
       },
       {
         "province": "福建省",
-        "orders": 1773,
-        "sales": 70607.42
+        "orders": 1777,
+        "sales": 70741.42
       },
       {
         "province": "湖南省",
-        "orders": 1767,
-        "sales": 66878.28
+        "orders": 1768,
+        "sales": 66907.28
       },
       {
         "province": "湖北省",
-        "orders": 1674,
-        "sales": 62739.19
+        "orders": 1678,
+        "sales": 62865.28
       },
       {
         "province": "安徽省",
-        "orders": 1510,
-        "sales": 56477.6
+        "orders": 1515,
+        "sales": 56607.31
       },
       {
         "province": "河北省",
-        "orders": 1460,
-        "sales": 52315.78
+        "orders": 1461,
+        "sales": 52375.78
       },
       {
         "province": "上海",
-        "orders": 1409,
-        "sales": 59610.69
+        "orders": 1410,
+        "sales": 59643.69
       },
       {
         "province": "江西省",
-        "orders": 1274,
-        "sales": 47497.75
+        "orders": 1277,
+        "sales": 47720.75
       },
       {
         "province": "北京",
-        "orders": 1209,
-        "sales": 50753.38
+        "orders": 1211,
+        "sales": 50795.09
       },
       {
         "province": "陕西省",
-        "orders": 1146,
-        "sales": 40035.69
+        "orders": 1151,
+        "sales": 40198.69
       },
       {
         "province": "广西壮族自治区",
-        "orders": 1020,
-        "sales": 38237.63
+        "orders": 1022,
+        "sales": 38295.63
       },
       {
         "province": "辽宁省",
-        "orders": 928,
-        "sales": 34173.15
+        "orders": 929,
+        "sales": 34233.15
       },
       {
         "province": "重庆",
@@ -734,13 +734,13 @@
       },
       {
         "province": "山西省",
-        "orders": 678,
-        "sales": 25151.43
+        "orders": 679,
+        "sales": 25180.43
       },
       {
         "province": "贵州省",
-        "orders": 670,
-        "sales": 25247.14
+        "orders": 671,
+        "sales": 25280.14
       }
     ],
     "daily_ship": [
@@ -1756,7 +1756,12 @@
       },
       {
         "date": "2026-12-20",
-        "orders": 15,
+        "orders": 53,
+        "carriers": 4
+      },
+      {
+        "date": "2026-12-21",
+        "orders": 30,
         "carriers": 2
       }
     ],
@@ -5229,12 +5234,32 @@
       {
         "date": "2026-12-20",
         "name": "申通",
-        "orders": 13
+        "orders": 39
       },
       {
         "date": "2026-12-20",
         "name": "中通",
-        "orders": 2
+        "orders": 12
+      },
+      {
+        "date": "2026-12-20",
+        "name": "ZTO",
+        "orders": 1
+      },
+      {
+        "date": "2026-12-20",
+        "name": "STO",
+        "orders": 1
+      },
+      {
+        "date": "2026-12-21",
+        "name": "申通",
+        "orders": 20
+      },
+      {
+        "date": "2026-12-21",
+        "name": "中通",
+        "orders": 10
       }
     ],
     "daily_province": [
@@ -37130,33 +37155,105 @@
       },
       {
         "date": "2026-12-20",
+        "province": "广东省",
+        "orders": 7,
+        "sales": 399.51
+      },
+      {
+        "date": "2026-12-20",
         "province": "浙江省",
-        "orders": 3,
-        "sales": 102.51
+        "orders": 5,
+        "sales": 164.51
+      },
+      {
+        "date": "2026-12-20",
+        "province": "安徽省",
+        "orders": 5,
+        "sales": 124.71
+      },
+      {
+        "date": "2026-12-20",
+        "province": "福建省",
+        "orders": 4,
+        "sales": 134.0
       },
       {
         "date": "2026-12-20",
         "province": "江苏省",
-        "orders": 2,
-        "sales": 88.51
+        "orders": 4,
+        "sales": 191.51
       },
       {
         "date": "2026-12-20",
-        "province": "广东省",
-        "orders": 2,
-        "sales": 166.51
+        "province": "陕西省",
+        "orders": 3,
+        "sales": 93.0
+      },
+      {
+        "date": "2026-12-20",
+        "province": "河南省",
+        "orders": 3,
+        "sales": 88.38
       },
       {
         "date": "2026-12-20",
         "province": "四川省",
+        "orders": 3,
+        "sales": 95.0
+      },
+      {
+        "date": "2026-12-20",
+        "province": "吉林省",
+        "orders": 3,
+        "sales": 162.0
+      },
+      {
+        "date": "2026-12-20",
+        "province": "湖北省",
+        "orders": 2,
+        "sales": 37.09
+      },
+      {
+        "date": "2026-12-20",
+        "province": "江西省",
+        "orders": 2,
+        "sales": 161.55
+      },
+      {
+        "date": "2026-12-20",
+        "province": "广西壮族自治区",
         "orders": 2,
         "sales": 62.0
       },
       {
         "date": "2026-12-20",
-        "province": "陕西省",
+        "province": "山东省",
+        "orders": 2,
+        "sales": 55.0
+      },
+      {
+        "date": "2026-12-20",
+        "province": "北京",
+        "orders": 2,
+        "sales": 31.09
+      },
+      {
+        "date": "2026-12-20",
+        "province": "黑龙江省",
         "orders": 1,
-        "sales": 29.0
+        "sales": 35.0
+      },
+      {
+        "date": "2026-12-20",
+        "province": "辽宁省",
+        "orders": 1,
+        "sales": 60.0
+      },
+      {
+        "date": "2026-12-20",
+        "province": "贵州省",
+        "orders": 1,
+        "sales": 33.0
       },
       {
         "date": "2026-12-20",
@@ -37166,27 +37263,123 @@
       },
       {
         "date": "2026-12-20",
-        "province": "江西省",
+        "province": "天津",
         "orders": 1,
-        "sales": 128.55
+        "sales": 3.71
       },
       {
         "date": "2026-12-20",
+        "province": "内蒙古自治区",
+        "orders": 1,
+        "sales": 63.0
+      },
+      {
+        "date": "2026-12-21",
+        "province": "浙江省",
+        "orders": 5,
+        "sales": 196.0
+      },
+      {
+        "date": "2026-12-21",
+        "province": "陕西省",
+        "orders": 3,
+        "sales": 99.0
+      },
+      {
+        "date": "2026-12-21",
+        "province": "江苏省",
+        "orders": 3,
+        "sales": 112.51
+      },
+      {
+        "date": "2026-12-21",
+        "province": "湖北省",
+        "orders": 2,
+        "sales": 89.0
+      },
+      {
+        "date": "2026-12-21",
+        "province": "河南省",
+        "orders": 2,
+        "sales": 66.0
+      },
+      {
+        "date": "2026-12-21",
+        "province": "江西省",
+        "orders": 2,
+        "sales": 190.0
+      },
+      {
+        "date": "2026-12-21",
+        "province": "广东省",
+        "orders": 2,
+        "sales": 229.0
+      },
+      {
+        "date": "2026-12-21",
+        "province": "黑龙江省",
+        "orders": 1,
+        "sales": 65.0
+      },
+      {
+        "date": "2026-12-21",
+        "province": "湖南省",
+        "orders": 1,
+        "sales": 29.0
+      },
+      {
+        "date": "2026-12-21",
+        "province": "河北省",
+        "orders": 1,
+        "sales": 60.0
+      },
+      {
+        "date": "2026-12-21",
         "province": "广西壮族自治区",
+        "orders": 1,
+        "sales": 29.0
+      },
+      {
+        "date": "2026-12-21",
+        "province": "山西省",
+        "orders": 1,
+        "sales": 29.0
+      },
+      {
+        "date": "2026-12-21",
+        "province": "安徽省",
+        "orders": 1,
+        "sales": 29.0
+      },
+      {
+        "date": "2026-12-21",
+        "province": "宁夏回族自治区",
+        "orders": 1,
+        "sales": 8.71
+      },
+      {
+        "date": "2026-12-21",
+        "province": "四川省",
+        "orders": 1,
+        "sales": 29.0
+      },
+      {
+        "date": "2026-12-21",
+        "province": "北京",
         "orders": 1,
         "sales": 33.0
       },
       {
-        "date": "2026-12-20",
-        "province": "安徽省",
+        "date": "2026-12-21",
+        "province": "内蒙古自治区",
         "orders": 1,
-        "sales": 24.0
+        "sales": 33.0
       },
       {
-        "date": "2026-12-20",
-        "province": "北京",
+        "date": "2026-12-21",
+        "province": "上海",
         "orders": 1,
-        "sales": 22.38
+        "sales": 33.0
       }
     ]
   }
