@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "v23",
-    "generated_at": "2026-12-30 10:36:28",
+    "generated_at": "2026-12-30 10:57:41",
     "data_range": {
       "from": "2026-04-17",
       "to": "2026-12-29"
@@ -11,7 +11,8 @@
       "天猫",
       "抖店",
       "小红书",
-      "拼多多"
+      "拼多多",
+      "丁香医生"
     ],
     "note": "三维度(付款/净销售/出库)+按退款时间切换。退款计入条件: refund_time IS NOT NULL AND status!=2。前端切换时净销售额跟随重算。"
   },
@@ -9066,6 +9067,17 @@
       "cost": 107.99
     },
     {
+      "date": "2026-12-17",
+      "platform": "丁香医生",
+      "is_bd": false,
+      "orders": 1,
+      "net_orders": 1,
+      "sales": 31.0,
+      "refund": 0.0,
+      "net_sales": 31.0,
+      "cost": 4.75
+    },
+    {
       "date": "2026-12-18",
       "platform": "天猫",
       "is_bd": false,
@@ -9275,6 +9287,17 @@
       "cost": 63.41
     },
     {
+      "date": "2026-12-22",
+      "platform": "丁香医生",
+      "is_bd": false,
+      "orders": 3,
+      "net_orders": 3,
+      "sales": 129.83,
+      "refund": 0.0,
+      "net_sales": 129.83,
+      "cost": 18.45
+    },
+    {
       "date": "2026-12-23",
       "platform": "天猫",
       "is_bd": false,
@@ -9306,6 +9329,17 @@
       "refund": 0.0,
       "net_sales": 200.7,
       "cost": 56.56
+    },
+    {
+      "date": "2026-12-23",
+      "platform": "丁香医生",
+      "is_bd": false,
+      "orders": 2,
+      "net_orders": 2,
+      "sales": 78.85,
+      "refund": 0.0,
+      "net_sales": 78.85,
+      "cost": 11.6
     },
     {
       "date": "2026-12-24",
@@ -9341,6 +9375,17 @@
       "cost": 45.2
     },
     {
+      "date": "2026-12-24",
+      "platform": "丁香医生",
+      "is_bd": false,
+      "orders": 1,
+      "net_orders": 1,
+      "sales": 46.0,
+      "refund": 0.0,
+      "net_sales": 46.0,
+      "cost": 6.85
+    },
+    {
       "date": "2026-12-25",
       "platform": "天猫",
       "is_bd": false,
@@ -9372,6 +9417,17 @@
       "refund": 0.0,
       "net_sales": 52.0,
       "cost": 15.56
+    },
+    {
+      "date": "2026-12-25",
+      "platform": "丁香医生",
+      "is_bd": false,
+      "orders": 1,
+      "net_orders": 1,
+      "sales": 24.8,
+      "refund": 0.0,
+      "net_sales": 24.8,
+      "cost": 4.75
     },
     {
       "date": "2026-12-26",
@@ -9493,6 +9549,17 @@
       "refund": 0.0,
       "net_sales": 52.9,
       "cost": 7.98
+    },
+    {
+      "date": "2026-12-29",
+      "platform": "丁香医生",
+      "is_bd": false,
+      "orders": 13,
+      "net_orders": 13,
+      "sales": 536.0,
+      "refund": 0.0,
+      "net_sales": 536.0,
+      "cost": 78.55
     }
   ],
   "shipping_daily": [
@@ -18363,6 +18430,17 @@
       "cost": 107.99
     },
     {
+      "date": "2026-12-17",
+      "platform": "丁香医生",
+      "is_bd": false,
+      "orders": 1,
+      "net_orders": 1,
+      "sales": 31.0,
+      "refund": 0.0,
+      "net_sales": 31.0,
+      "cost": 4.75
+    },
+    {
       "date": "2026-12-18",
       "platform": "天猫",
       "is_bd": false,
@@ -18561,6 +18639,17 @@
       "cost": 63.41
     },
     {
+      "date": "2026-12-22",
+      "platform": "丁香医生",
+      "is_bd": false,
+      "orders": 3,
+      "net_orders": 3,
+      "sales": 129.83,
+      "refund": 0.0,
+      "net_sales": 129.83,
+      "cost": 18.45
+    },
+    {
       "date": "2026-12-23",
       "platform": "天猫",
       "is_bd": false,
@@ -18627,6 +18716,17 @@
       "cost": 45.2
     },
     {
+      "date": "2026-12-24",
+      "platform": "丁香医生",
+      "is_bd": false,
+      "orders": 2,
+      "net_orders": 2,
+      "sales": 100.0,
+      "refund": 0.0,
+      "net_sales": 100.0,
+      "cost": 13.7
+    },
+    {
       "date": "2026-12-25",
       "platform": "天猫",
       "is_bd": false,
@@ -18680,6 +18780,17 @@
       "refund": 35.3,
       "net_sales": 1434.78,
       "cost": 256.26
+    },
+    {
+      "date": "2026-12-26",
+      "platform": "丁香医生",
+      "is_bd": false,
+      "orders": 1,
+      "net_orders": 1,
+      "sales": 24.8,
+      "refund": 0.0,
+      "net_sales": 24.8,
+      "cost": 4.75
     },
     {
       "date": "2026-12-27",
@@ -18781,6 +18892,17 @@
       "cost": 7.98
     },
     {
+      "date": "2026-12-29",
+      "platform": "丁香医生",
+      "is_bd": false,
+      "orders": 2,
+      "net_orders": 2,
+      "sales": 75.0,
+      "refund": 0.0,
+      "net_sales": 75.0,
+      "cost": 11.6
+    },
+    {
       "date": "2026-12-30",
       "platform": "天猫",
       "is_bd": false,
@@ -18801,6 +18923,17 @@
       "refund": 0.0,
       "net_sales": 448.0,
       "cost": 88.22
+    },
+    {
+      "date": "2026-12-30",
+      "platform": "丁香医生",
+      "is_bd": false,
+      "orders": 10,
+      "net_orders": 10,
+      "sales": 412.0,
+      "refund": 0.0,
+      "net_sales": 412.0,
+      "cost": 60.1
     }
   ],
   "refund_daily": [
@@ -41583,14 +41716,24 @@
       "bd_count": 0,
       "first_date": "2026-08-04",
       "last_date": "2026-12-29"
+    },
+    "丁香医生": {
+      "sales": 846.48,
+      "orders": 21,
+      "refund": 0.0,
+      "net": 846.48,
+      "cost": 124.95,
+      "bd_count": 0,
+      "first_date": "2026-12-17",
+      "last_date": "2026-12-29"
     }
   },
   "total_summary": {
-    "sales": 1919459.74,
-    "orders": 47891,
+    "sales": 1920306.22,
+    "orders": 47912,
     "refund": 402558.59,
-    "net": 1516901.15,
-    "cost": 408097.03
+    "net": 1517747.63,
+    "cost": 408221.98
   },
   "dim_products": [
     {
